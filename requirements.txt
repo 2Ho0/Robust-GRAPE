@@ -1,0 +1,20 @@
+pennylane==0.44.1
+pennylane-lightning==0.44.0
+matplotlib==3.10.8
+numpy>=1.26
+qutip==5.2.3
+
+# JAX & RL Ecosystem (Flax installed without problematic dependencies on Windows)
+jax>=0.4.20
+jaxlib>=0.4.20
+
+# Manual dependencies for Flax
+msgpack
+PyYAML
+typing-extensions
+optax>=0.2
+rich>=11.1
+treescope>=0.1.7
+
+# Note: Install flax separately with --no-deps to avoid orbax/tensorstore errors
+# pip install flax>=0.8 --no-deps

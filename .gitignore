@@ -1,0 +1,5 @@
+results/
+*.png
+*.m
+*.asv
+__pycache__/
